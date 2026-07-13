@@ -1,0 +1,14 @@
+{
+  "_comment": "Vendor QLC log-page map for obs dims 14-19. Offsets/format are PLACEHOLDERS. Get the real values from the SSIR firmware team, set 'available' to true, and rename to vendor_config.json. Until then the hardware backend uses SMART-derived proxies. Common log IDs: Samsung 0xCA, Micron 0xD0, SK Hynix 0xCA, Kioxia 0xFB.",
+  "log_id": "0xCA",
+  "log_len": 512,
+  "available": false,
+  "fields": {
+    "ecc_strength_pct":     {"offset": 16,  "fmt": "<H", "scale": 0.01, "kind": "value"},
+    "read_retry_count":     {"offset": 24,  "fmt": "B",  "scale": 1.0,  "kind": "value"},
+    "uecc_flag":            {"offset": 32,  "fmt": "B",  "scale": 1.0,  "kind": "flag"},
+    "read_disturb_raw":     {"offset": 40,  "fmt": "<I", "scale": 1.0,  "kind": "value"},
+    "slc_occupancy_pct":    {"offset": 48,  "fmt": "<H", "scale": 0.01, "kind": "value"},
+    "program_disturb_flag": {"offset": 56,  "fmt": "B",  "scale": 1.0,  "kind": "flag"}
+  }
+}

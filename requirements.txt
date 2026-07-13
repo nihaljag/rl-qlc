@@ -1,0 +1,9 @@
+gymnasium>=1.0
+stable-baselines3>=2.4
+sb3-contrib>=2.4
+torch>=2.6
+numpy>=1.26
+tensorboard>=2.13
+tqdm>=4.66
+rich>=13.0
+pytest>=8.0

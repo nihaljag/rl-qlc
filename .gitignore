@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+data/vendor_config.json
+*.zip
+.pytest_cache/
